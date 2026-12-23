@@ -7,43 +7,38 @@
         <!-- Logo -->
         <a href="/" class="flex items-center gap-3" aria-label="TRL Home Solutions home">
           <img src="/images/logo/TRLbutton-96.png" alt="" width="48" height="48" class="h-10 md:h-12 w-auto">
-          <span class="text-white font-bold text-xl hidden sm:block tracking-wide">TRL HOME SOLUTIONS</span>
+          <span class="text-white font-bold text-xl hidden sm:block lg:hidden xl:block tracking-wide whitespace-nowrap">TRL HOME SOLUTIONS</span>
         </a>
 
         <!-- Desktop Nav -->
-        <nav class="hidden lg:flex items-center gap-7" aria-label="Main">
-          <div class="relative group">
-            <a href="/#services" class="text-gray-300 hover:text-white text-sm font-medium transition-colors inline-flex items-center gap-1.5 py-6">
-              Remodeling <i class="fas fa-chevron-down text-[10px]"></i>
-            </a>
-            <div class="absolute left-0 top-full w-64 bg-navy-900 border border-white/10 rounded-xl shadow-xl py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all">
-              <a href="/basement-remodeling/" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-white/5">Basement Remodeling</a>
-              <a href="/bathroom-remodeling/" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-white/5">Bathroom Remodeling</a>
-              <a href="/decks/" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-white/5">Decks</a>
-              <a href="/flooring-tile/" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-white/5">Flooring &amp; Tile</a>
-              <a href="/finish-carpentry/" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-white/5">Finish Carpentry</a>
-            </div>
-          </div>
+        <nav class="hidden lg:flex items-center gap-5" aria-label="Main">
           <a href="/handyman/" class="text-gray-300 hover:text-white text-sm font-medium transition-colors">Handyman</a>
           <a href="/punchlists/" class="text-gray-300 hover:text-white text-sm font-medium transition-colors">Punchlists</a>
+          <a href="/flooring-tile/" class="text-gray-300 hover:text-white text-sm font-medium transition-colors">Flooring</a>
+          <a href="/sheetrock/" class="text-gray-300 hover:text-white text-sm font-medium transition-colors">Sheetrock</a>
+          <a href="/finish-carpentry/" class="text-gray-300 hover:text-white text-sm font-medium transition-colors">Trim</a>
           <a href="/projects/" class="text-gray-300 hover:text-white text-sm font-medium transition-colors">Projects</a>
           <a href="/#reviews" class="text-gray-300 hover:text-white text-sm font-medium transition-colors">Reviews</a>
           <a href="/#about" class="text-gray-300 hover:text-white text-sm font-medium transition-colors">About</a>
         </nav>
 
         <!-- CTA + Mobile Toggle -->
-        <div class="flex items-center gap-3 sm:gap-4">
+        <div class="flex items-center gap-2 sm:gap-4">
           <!-- Mobile Call Button -->
-          <a href="tel:5092105010" class="md:hidden inline-flex items-center gap-1.5 bg-primary-600 text-white px-3 py-2.5 rounded-lg text-sm font-semibold transition-colors">
+          <a href="tel:5092105010" class="md:hidden inline-flex items-center gap-1.5 bg-primary-600 text-white px-2.5 py-2.5 rounded-lg text-sm font-semibold transition-colors">
             <i class="fas fa-phone text-xs"></i>
             <span>Call</span>
+          </a>
+          <a href="sms:+15092105010" class="md:hidden inline-flex items-center gap-1.5 border border-white/30 text-white px-2.5 py-2.5 rounded-lg text-sm font-semibold transition-colors">
+            <i class="fas fa-comment-sms text-xs"></i>
+            <span>Text</span>
           </a>
           <!-- Desktop Phone + Quote -->
           <a href="tel:5092105010" class="hidden md:flex items-center gap-2 text-white font-semibold text-sm whitespace-nowrap">
             <i class="fas fa-phone text-primary-500"></i>
             (509) 210-5010
           </a>
-          <a href="#contact" class="hidden md:inline-flex bg-primary-600 hover:bg-primary-700 text-white px-5 py-2.5 rounded-lg text-sm font-semibold transition-colors">
+          <a href="#contact" class="hidden md:inline-flex whitespace-nowrap bg-primary-600 hover:bg-primary-700 text-white px-5 py-2.5 rounded-lg text-sm font-semibold transition-colors">
             Get Free Estimate
           </a>
           <button id="mobile-toggle" type="button" class="lg:hidden text-white text-2xl p-2 -mr-2" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
@@ -56,15 +51,13 @@
       <!-- Mobile Menu -->
       <div id="mobile-menu" class="mobile-menu lg:hidden">
         <div class="pb-4 space-y-1">
-          <p class="text-gray-500 text-xs font-semibold uppercase tracking-wider pt-2">Remodeling</p>
-          <a href="/basement-remodeling/" class="block text-gray-300 hover:text-white py-2 pl-3 text-sm font-medium">Basement Remodeling</a>
-          <a href="/bathroom-remodeling/" class="block text-gray-300 hover:text-white py-2 pl-3 text-sm font-medium">Bathroom Remodeling</a>
-          <a href="/decks/" class="block text-gray-300 hover:text-white py-2 pl-3 text-sm font-medium">Decks</a>
-          <a href="/flooring-tile/" class="block text-gray-300 hover:text-white py-2 pl-3 text-sm font-medium">Flooring &amp; Tile</a>
-          <a href="/finish-carpentry/" class="block text-gray-300 hover:text-white py-2 pl-3 text-sm font-medium">Finish Carpentry</a>
-          <p class="text-gray-500 text-xs font-semibold uppercase tracking-wider pt-3">More</p>
+          <p class="text-gray-500 text-xs font-semibold uppercase tracking-wider pt-2">Services</p>
           <a href="/handyman/" class="block text-gray-300 hover:text-white py-2 pl-3 text-sm font-medium">Handyman Services</a>
-          <a href="/punchlists/" class="block text-gray-300 hover:text-white py-2 pl-3 text-sm font-medium">Pre &amp; Post-Sale Punchlists</a>
+          <a href="/punchlists/" class="block text-gray-300 hover:text-white py-2 pl-3 text-sm font-medium">Realtor &amp; Inspection Punchlists</a>
+          <a href="/flooring-tile/" class="block text-gray-300 hover:text-white py-2 pl-3 text-sm font-medium">LVP &amp; Laminate Flooring</a>
+          <a href="/sheetrock/" class="block text-gray-300 hover:text-white py-2 pl-3 text-sm font-medium">Sheetrock &amp; Drywall</a>
+          <a href="/finish-carpentry/" class="block text-gray-300 hover:text-white py-2 pl-3 text-sm font-medium">Trim &amp; Finish Carpentry</a>
+          <p class="text-gray-500 text-xs font-semibold uppercase tracking-wider pt-3">More</p>
           <a href="/projects/" class="block text-gray-300 hover:text-white py-2 pl-3 text-sm font-medium">Our Projects</a>
           <a href="/#reviews" class="block text-gray-300 hover:text-white py-2 pl-3 text-sm font-medium">Reviews</a>
           <a href="/#about" class="block text-gray-300 hover:text-white py-2 pl-3 text-sm font-medium">About</a>

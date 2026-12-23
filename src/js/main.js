@@ -218,6 +218,17 @@ document.querySelectorAll('.ba-carousel').forEach(carousel => {
 document.querySelectorAll('form[data-web3form]').forEach(form => {
   const status = form.querySelector('[data-form-status]');
 
+  // [data-contact-either]: phone or email is required, not both
+  const phone = form.elements.phone;
+  const email = form.elements.email;
+  const checkContact = () => {
+    if (!form.hasAttribute('data-contact-either')) return;
+    phone.setCustomValidity(phone.value.trim() || email.value.trim() ? '' : 'Please enter a phone number or an email address.');
+  };
+  phone?.addEventListener('input', checkContact);
+  email?.addEventListener('input', checkContact);
+  checkContact();
+
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
 
@@ -243,6 +254,7 @@ document.querySelectorAll('form[data-web3form]').forEach(form => {
         showFormStatus(status, 'success', 'Thank you! We\'ll get back to you within 24 hours.');
         form.reset();
         applyServiceDefault(form);
+        checkContact();
       } else {
         showFormStatus(status, 'error', 'Something went wrong. Please call us at (509) 210-5010.');
       }

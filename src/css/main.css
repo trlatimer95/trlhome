@@ -463,3 +463,12 @@ section[id] {
   .hero-slide { transition: none; }
   .animate-on-scroll { transition: none; }
 }
+
+/* iOS zooms the page when a focused field is under 16px */
+@media (max-width: 767px) {
+  form input,
+  form select,
+  form textarea {
+    font-size: 16px !important;
+  }
+}

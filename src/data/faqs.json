@@ -1,33 +1,8 @@
 [
   {
-    "q": "How long does a bathroom remodel take?",
-    "a": "A full bathroom remodel takes anywhere from two weeks to a month, depending on the size of the room, the materials and the scope.",
-    "tags": ["bathroom"]
-  },
-  {
-    "q": "Can we still use the bathroom during the remodel?",
-    "a": "We try to keep areas usable while we work. If major plumbing is being done or the floor has to come up, expect some interruption.",
-    "tags": ["bathroom"]
-  },
-  {
-    "q": "Do you build new decks or only repair them?",
-    "a": "Both. We build new decks, and we repair and refinish existing ones, in wood or composite.",
-    "tags": ["decks"]
-  },
-  {
-    "q": "How long does it take to finish a basement?",
-    "a": "It depends on the scope. Finishing a completely unfinished basement usually takes about a month.",
-    "tags": ["basement"]
-  },
-  {
-    "q": "Can you add egress windows and a bathroom?",
-    "a": "Yes. We install egress windows, with the concrete cutting done by a specialist we bring in, and we build basement bathrooms.",
-    "tags": ["basement"]
-  },
-  {
-    "q": "Do you build decks year-round?",
-    "a": "Usually, yes. We work on decks year-round, weather permitting.",
-    "tags": ["decks"]
+    "q": "What kind of work does TRL Home Solutions do?",
+    "a": "TRL Home Solutions is a family-owned handyman and home repair company in Spokane Valley, Washington. We do handyman repairs, realtor and inspection punchlists, LVP and laminate flooring, sheetrock patches and repairs, trim and finish carpentry, and bathroom refreshes.",
+    "tags": ["home"]
   },
   {
     "q": "Do you move furniture and remove the old flooring?",
@@ -41,8 +16,23 @@
   },
   {
     "q": "How soon can you get to a small job?",
-    "a": "Usually within two to three days.",
-    "tags": ["handyman"]
+    "a": "Usually within the week, sometimes the week after.",
+    "tags": ["home", "handyman", "sheetrock", "trim"]
+  },
+  {
+    "q": "How long does a bathroom refresh take?",
+    "a": "Usually a day or two. A refresh keeps the same layout and covers things like the vanity, toilet, flooring, paint and trim.",
+    "tags": ["handyman", "bathroom"]
+  },
+  {
+    "q": "Can you match my wall texture?",
+    "a": "Yes. We match the texture around the patch so the repair blends in with the rest of the wall.",
+    "tags": ["sheetrock"]
+  },
+  {
+    "q": "Do you paint after a drywall repair?",
+    "a": "We can, or we can leave it ready for paint if you would rather do that part yourself.",
+    "tags": ["sheetrock"]
   },
   {
     "q": "Can you work from a home inspection report?",
@@ -57,32 +47,32 @@
   {
     "q": "Are estimates free?",
     "a": "Yes, estimates are free. For some handyman jobs we can quote from photos or give a flat price, then finish the work on the first visit.",
-    "tags": ["home", "handyman", "punchlists"]
+    "tags": ["home", "handyman", "punchlists", "sheetrock", "trim", "flooring", "bathroom"]
   },
   {
     "q": "Is there a minimum job size?",
     "a": "No job is too small, but we do have a $150 minimum charge.",
-    "tags": ["home", "handyman"]
+    "tags": ["home", "handyman", "sheetrock", "trim", "bathroom"]
   },
   {
     "q": "Do you handle permits?",
     "a": "Yes. When a project needs a permit we take care of it, unless you would rather handle it yourself.",
-    "tags": ["home", "basement", "bathroom", "decks"]
+    "tags": ["home"]
   },
   {
     "q": "How does payment work?",
-    "a": "Projects start with a 50% deposit. Larger projects are then paid in milestones as the work progresses, and small jobs are paid on completion. We accept cash, check and card, and prefer cash or check.",
-    "tags": ["home", "basement", "bathroom", "decks", "flooring", "punchlists"]
+    "a": "Small jobs are paid when the work is done. Larger projects start with a 50% deposit, then are paid in milestones as the work progresses. We accept cash, check and card, and prefer cash or check.",
+    "tags": ["home", "bathroom", "flooring", "punchlists", "handyman", "sheetrock", "trim"]
   },
   {
     "q": "Who buys the materials?",
     "a": "We usually do. If there are specific materials you want to pick out and buy yourself, that works too.",
-    "tags": ["home", "handyman", "flooring"]
+    "tags": ["home", "handyman", "flooring", "trim"]
   },
   {
     "q": "Do you do all of the work yourselves?",
-    "a": "Our own crews handle the framing, sheetrock, flooring, tile, trim and carpentry. We bring in trusted trades for plumbing, electrical, HVAC and roofing, and for some siding, window, carpet and large painting work. We coordinate them so you deal with one company.",
-    "tags": ["home", "basement", "bathroom", "decks", "punchlists"]
+    "a": "We handle the framing, sheetrock, flooring, trim and carpentry. We bring in trusted trades for larger plumbing and electrical work, HVAC and roofing, and for some siding, window, carpet and large painting work. We coordinate them so you deal with one company.",
+    "tags": ["home", "punchlists"]
   },
   {
     "q": "What areas do you serve?",

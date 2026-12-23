@@ -1,5 +1,386 @@
 [
   {
+    "id": "carpet-to-lvp",
+    "title": "Carpet to LVP Flooring",
+    "desc": "New luxury vinyl plank across the main floor, replacing worn carpet in the living room, family room and hallway and continuing through the kitchen, dining area and laundry.",
+    "tags": [
+      "flooring"
+    ],
+    "featured": false,
+    "slides": [
+      {
+        "after": "/images/portfolio/carpet-to-lvp/living-after.jpg",
+        "afterAlt": "Living room with new luxury vinyl plank flooring",
+        "before": "/images/portfolio/carpet-to-lvp/living-before.jpg",
+        "beforeAlt": "Living room with worn carpet before new flooring"
+      },
+      {
+        "after": "/images/portfolio/carpet-to-lvp/family-after.jpg",
+        "afterAlt": "Family room with new luxury vinyl plank flooring",
+        "before": "/images/portfolio/carpet-to-lvp/family-before.jpg",
+        "beforeAlt": "Family room with old carpet being pulled up"
+      },
+      {
+        "after": "/images/portfolio/carpet-to-lvp/hallway-after.jpg",
+        "afterAlt": "Hallway with new luxury vinyl plank flooring",
+        "before": "/images/portfolio/carpet-to-lvp/hallway-before.jpg",
+        "beforeAlt": "Hallway with worn carpet before new flooring"
+      },
+      {
+        "after": "/images/portfolio/carpet-to-lvp/kitchen-dining-after.jpg",
+        "afterAlt": "Kitchen and dining nook with new luxury vinyl plank flooring",
+        "caption": "Kitchen and dining",
+        "fit": "contain"
+      },
+      {
+        "after": "/images/portfolio/carpet-to-lvp/laundry-after.jpg",
+        "afterAlt": "Laundry room and back hall with new luxury vinyl plank flooring",
+        "caption": "Laundry and back hall",
+        "fit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "presale-punchlist-details",
+    "title": "Pre-Sale Punch List Details",
+    "desc": "The smaller fixes from the same pre-sale punch list: replaced door trim, new door knobs, repaired bifold closet doors and new floor vents.",
+    "tags": [
+      "punchlist",
+      "carpentry",
+      "handyman"
+    ],
+    "featured": false,
+    "slides": [
+      {
+        "after": "/images/portfolio/presale-punchlist-details/01-exterior-door.jpg",
+        "afterAlt": "Exterior door with new trim",
+        "caption": "Exterior door and trim"
+      },
+      {
+        "after": "/images/portfolio/presale-punchlist-details/02-interior-door.jpg",
+        "afterAlt": "Interior door with new knob and trim",
+        "caption": "Interior door, new trim and knob",
+        "fit": "contain"
+      },
+      {
+        "after": "/images/portfolio/presale-punchlist-details/03-closet-doors.jpg",
+        "afterAlt": "Repaired bifold closet doors in a bedroom",
+        "caption": "Bifold closet doors repaired",
+        "fit": "contain"
+      },
+      {
+        "after": "/images/portfolio/presale-punchlist-details/04-floor-vent.jpg",
+        "afterAlt": "New floor vent cover installed on a hardwood floor",
+        "caption": "New floor vent"
+      }
+    ]
+  },
+  {
+    "id": "hallway-wainscoting",
+    "title": "Hallway Wainscoting",
+    "desc": "Installed wainscoting panels and fresh paint to add character and a finished look to the hallway.",
+    "tags": [
+      "carpentry"
+    ],
+    "featured": false,
+    "slides": [
+      {
+        "after": "/images/portfolio/hallway-wainscoting/after.jpg",
+        "afterAlt": "Hallway wainscoting after",
+        "before": "/images/portfolio/hallway-wainscoting/before.jpg",
+        "beforeAlt": "Hallway wainscoting before"
+      }
+    ]
+  },
+  {
+    "id": "stove-removal-repairs",
+    "title": "Wood Stove Removal &amp; Repairs",
+    "desc": "Removed a wood stove and its exterior stovepipe, then patched the siding where the pipe ran. In the bathroom: new sheetrock and paint, a small chase built around a pipe, LVP tile flooring and trim. We also swapped out two exterior doors and painted the trim.",
+    "tags": [
+      "handyman",
+      "exterior",
+      "carpentry",
+      "sheetrock"
+    ],
+    "featured": false,
+    "slides": [
+      {
+        "after": "/images/portfolio/stove-removal-repairs/01-stovepipe-before.jpg",
+        "afterAlt": "Metal stovepipe running up the exterior siding of a home before removal",
+        "caption": "Before: stovepipe on the siding",
+        "fit": "contain"
+      },
+      {
+        "after": "/images/portfolio/stove-removal-repairs/02-siding-patched.jpg",
+        "afterAlt": "Board and batten siding patched where a stovepipe was removed",
+        "caption": "Pipe removed, siding patched",
+        "fit": "contain"
+      },
+      {
+        "after": "/images/portfolio/stove-removal-repairs/03-siding-wide.jpg",
+        "afterAlt": "Side of a home with repaired siding after stovepipe removal",
+        "caption": "Finished wall",
+        "fit": "contain"
+      },
+      {
+        "after": "/images/portfolio/stove-removal-repairs/04-bathroom.jpg",
+        "afterAlt": "Small bathroom with new sheetrock, paint, LVP tile floor and trim",
+        "caption": "Bathroom: sheetrock, paint, floor and trim",
+        "fit": "contain"
+      },
+      {
+        "after": "/images/portfolio/stove-removal-repairs/05-exterior-doors.jpg",
+        "afterAlt": "Two new white exterior doors with freshly painted dark trim",
+        "caption": "Doors swapped, trim painted"
+      }
+    ]
+  },
+  {
+    "id": "sliding-door-trim",
+    "title": "Sliding Door Trim",
+    "desc": "Replaced and finished trim around sliding door for a clean, polished look.",
+    "tags": [
+      "carpentry",
+      "handyman"
+    ],
+    "featured": false,
+    "slides": [
+      {
+        "after": "/images/portfolio/sliding-door/after.jpg",
+        "afterAlt": "Sliding door trim after",
+        "before": "/images/portfolio/sliding-door/before.jpg",
+        "beforeAlt": "Sliding door trim before"
+      }
+    ]
+  },
+  {
+    "id": "exterior-stair-repair",
+    "title": "Exterior Stair &amp; Rot Repair",
+    "desc": "Rot turned up behind an exterior staircase during a pre-sale punch list. We cut out the damage, repaired the framing and built new stairs, then replaced the treads on the second set of steps.",
+    "tags": [
+      "punchlist",
+      "carpentry",
+      "exterior",
+      "handyman"
+    ],
+    "featured": true,
+    "slides": [
+      {
+        "after": "/images/portfolio/exterior-stair-repair/01-rot-found.jpg",
+        "afterAlt": "Rotted sheathing and framing found behind an exterior staircase",
+        "caption": "Rot found behind the stairs"
+      },
+      {
+        "after": "/images/portfolio/exterior-stair-repair/02-rot-detail.jpg",
+        "afterAlt": "Close-up of rotted rim framing at the door threshold",
+        "caption": "Extent of the damage"
+      },
+      {
+        "after": "/images/portfolio/exterior-stair-repair/03-framing-repaired.jpg",
+        "afterAlt": "Exposed wall framing and insulation after damaged material was removed",
+        "caption": "Damaged material removed, framing repaired"
+      },
+      {
+        "after": "/images/portfolio/exterior-stair-repair/04-new-stairs.jpg",
+        "afterAlt": "New exterior stairs built at a patio door",
+        "caption": "New stairs built"
+      },
+      {
+        "after": "/images/portfolio/exterior-stair-repair/05-finished-stairs.jpg",
+        "afterAlt": "Finished exterior stairs with new door trim",
+        "caption": "Finished stairs and door trim"
+      },
+      {
+        "after": "/images/portfolio/exterior-stair-repair/06-both-sets.jpg",
+        "afterAlt": "Two sets of finished exterior steps along the back of a home",
+        "caption": "Both sets of steps complete"
+      }
+    ]
+  },
+  {
+    "id": "lvp-flooring",
+    "title": "LVP Flooring Install",
+    "desc": "Whole-home luxury vinyl plank installation — hallway, living room, dining room, kitchen, entry, and bathroom.",
+    "tags": [
+      "flooring"
+    ],
+    "featured": false,
+    "slides": [
+      {
+        "after": "/images/portfolio/22nd-ct-flooring/hallway-after.jpg",
+        "afterAlt": "Hallway LVP flooring after",
+        "before": "/images/portfolio/22nd-ct-flooring/hallway-before.jpg",
+        "beforeAlt": "Hallway before flooring"
+      },
+      {
+        "after": "/images/portfolio/22nd-ct-flooring/living-after.jpg",
+        "afterAlt": "Living room LVP flooring after",
+        "before": "/images/portfolio/22nd-ct-flooring/living-before.jpg",
+        "beforeAlt": "Living room before flooring"
+      },
+      {
+        "after": "/images/portfolio/22nd-ct-flooring/dining-after.jpg",
+        "afterAlt": "Dining room LVP flooring after",
+        "before": "/images/portfolio/22nd-ct-flooring/dining-before.jpg",
+        "beforeAlt": "Dining room before flooring"
+      },
+      {
+        "after": "/images/portfolio/22nd-ct-flooring/bathroom-after.jpg",
+        "afterAlt": "Bathroom LVP flooring after",
+        "before": "/images/portfolio/22nd-ct-flooring/bathroom-before.jpg",
+        "beforeAlt": "Bathroom before flooring"
+      },
+      {
+        "after": "/images/portfolio/22nd-ct-flooring/entry-after.jpg",
+        "afterAlt": "Entry with new LVP flooring"
+      },
+      {
+        "after": "/images/portfolio/22nd-ct-flooring/kitchen-after.jpg",
+        "afterAlt": "Kitchen with new LVP flooring"
+      }
+    ]
+  },
+  {
+    "id": "room-repair-flooring",
+    "title": "Room Repair, Flooring &amp; Trim",
+    "desc": "Drywall patch, insulation, moisture barrier, flooring reinstalled and new trim. The homeowner chose to handle the final paint.",
+    "tags": [
+      "flooring",
+      "carpentry",
+      "handyman",
+      "sheetrock"
+    ],
+    "featured": false,
+    "slides": [
+      {
+        "after": "/images/portfolio/room-repair-flooring/01-finished-room.jpg",
+        "afterAlt": "Room with repaired drywall, reinstalled flooring and new baseboard trim",
+        "caption": "Patched wall, reinstalled floor, new trim",
+        "fit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "window-sills",
+    "title": "Window Sills",
+    "desc": "Repaired and refinished damaged window sills — restoring a clean, polished look.",
+    "tags": [
+      "carpentry",
+      "handyman"
+    ],
+    "featured": false,
+    "slides": [
+      {
+        "after": "/images/portfolio/window-sills/sill1After.jpg",
+        "afterAlt": "Window sill 1 after",
+        "before": "/images/portfolio/window-sills/sill1Before.jpg",
+        "beforeAlt": "Window sill 1 before"
+      },
+      {
+        "after": "/images/portfolio/window-sills/sill2After.jpg",
+        "afterAlt": "Window sill 2 after",
+        "before": "/images/portfolio/window-sills/sill2Before.jpg",
+        "beforeAlt": "Window sill 2 before"
+      }
+    ]
+  },
+  {
+    "id": "vanity-painting",
+    "title": "Vanity Painting",
+    "desc": "Transformed dated oak vanities with bold paint, new hardware, and modern faucets.",
+    "tags": [
+      "bathroom",
+      "handyman"
+    ],
+    "featured": false,
+    "slides": [
+      {
+        "after": "/images/portfolio/vanity-painting/after-1.jpg",
+        "afterAlt": "Single vanity after",
+        "before": "/images/portfolio/vanity-painting/before-1.jpg",
+        "beforeAlt": "Single vanity before"
+      },
+      {
+        "after": "/images/portfolio/vanity-painting/after-2.jpg",
+        "afterAlt": "Double vanity after",
+        "before": "/images/portfolio/vanity-painting/before-2.jpg",
+        "beforeAlt": "Double vanity before"
+      }
+    ]
+  },
+  {
+    "id": "flooring-install",
+    "title": "Flooring Install",
+    "desc": "Replaced old parquet and carpet with durable LVP flooring throughout kitchen, stairs, and living areas.",
+    "tags": [
+      "flooring"
+    ],
+    "featured": false,
+    "slides": [
+      {
+        "after": "/images/portfolio/flooring-install/kitchen-after.jpg",
+        "afterAlt": "Kitchen floor after",
+        "before": "/images/portfolio/flooring-install/kitchen-before.jpg",
+        "beforeAlt": "Kitchen floor before"
+      },
+      {
+        "after": "/images/portfolio/flooring-install/stairs-after.jpg",
+        "afterAlt": "Stairs after",
+        "before": "/images/portfolio/flooring-install/stairs-before.jpg",
+        "beforeAlt": "Stairs before"
+      }
+    ]
+  },
+  {
+    "id": "basement-bedrooms",
+    "title": "Basement Bedrooms",
+    "desc": "Removed wood paneling, new drywall, fresh paint with accent walls, new doors, and egress windows.",
+    "tags": [
+      "basement",
+      "remodel",
+      "sheetrock"
+    ],
+    "featured": true,
+    "slides": [
+      {
+        "after": "/images/portfolio/basement-bedroom/after-1.jpg",
+        "afterAlt": "Basement bedroom after",
+        "before": "/images/portfolio/basement-bedroom/before-1.jpg",
+        "beforeAlt": "Basement bedroom before"
+      },
+      {
+        "after": "/images/portfolio/basement-bedroom/after-2.jpg",
+        "afterAlt": "Basement bedroom 2 after",
+        "before": "/images/portfolio/basement-bedroom/before-2.jpg",
+        "beforeAlt": "Basement bedroom 2 before"
+      }
+    ]
+  },
+  {
+    "id": "bedroom-renovation",
+    "title": "Bedroom Renovation",
+    "desc": "Removed wallpaper, fresh paint with accent walls, and new carpet for clean, modern bedrooms.",
+    "tags": [
+      "remodel",
+      "handyman"
+    ],
+    "featured": false,
+    "slides": [
+      {
+        "after": "/images/portfolio/bedroom-renovation/after-1.jpg",
+        "afterAlt": "Bedroom 1 after",
+        "before": "/images/portfolio/bedroom-renovation/before-1.jpg",
+        "beforeAlt": "Bedroom 1 before"
+      },
+      {
+        "after": "/images/portfolio/bedroom-renovation/after-2.jpg",
+        "afterAlt": "Bedroom 2 after",
+        "before": "/images/portfolio/bedroom-renovation/before-2.jpg",
+        "beforeAlt": "Bedroom 2 before"
+      }
+    ]
+  },
+  {
     "id": "presale-remodel",
     "title": "Pre-sale Home Remodel",
     "desc": "Full-home renovation to maximize sale value — entry, living areas, bedrooms, basement, stairs, deck, and exterior refresh.",
@@ -159,74 +540,6 @@
     ]
   },
   {
-    "id": "exterior-stair-repair",
-    "title": "Exterior Stair &amp; Rot Repair",
-    "desc": "Rot turned up behind an exterior staircase during a pre-sale punch list. We cut out the damage, repaired the framing and built new stairs, then replaced the treads on the second set of steps.",
-    "tags": [
-      "punchlist",
-      "carpentry",
-      "exterior",
-      "handyman"
-    ],
-    "featured": true,
-    "slides": [
-      {
-        "after": "/images/portfolio/exterior-stair-repair/01-rot-found.jpg",
-        "afterAlt": "Rotted sheathing and framing found behind an exterior staircase",
-        "caption": "Rot found behind the stairs"
-      },
-      {
-        "after": "/images/portfolio/exterior-stair-repair/02-rot-detail.jpg",
-        "afterAlt": "Close-up of rotted rim framing at the door threshold",
-        "caption": "Extent of the damage"
-      },
-      {
-        "after": "/images/portfolio/exterior-stair-repair/03-framing-repaired.jpg",
-        "afterAlt": "Exposed wall framing and insulation after damaged material was removed",
-        "caption": "Damaged material removed, framing repaired"
-      },
-      {
-        "after": "/images/portfolio/exterior-stair-repair/04-new-stairs.jpg",
-        "afterAlt": "New exterior stairs built at a patio door",
-        "caption": "New stairs built"
-      },
-      {
-        "after": "/images/portfolio/exterior-stair-repair/05-finished-stairs.jpg",
-        "afterAlt": "Finished exterior stairs with new door trim",
-        "caption": "Finished stairs and door trim"
-      },
-      {
-        "after": "/images/portfolio/exterior-stair-repair/06-both-sets.jpg",
-        "afterAlt": "Two sets of finished exterior steps along the back of a home",
-        "caption": "Both sets of steps complete"
-      }
-    ]
-  },
-  {
-    "id": "basement-bedrooms",
-    "title": "Basement Bedrooms",
-    "desc": "Removed wood paneling, new drywall, fresh paint with accent walls, new doors, and egress windows.",
-    "tags": [
-      "basement",
-      "remodel"
-    ],
-    "featured": true,
-    "slides": [
-      {
-        "after": "/images/portfolio/basement-bedroom/after-1.jpg",
-        "afterAlt": "Basement bedroom after",
-        "before": "/images/portfolio/basement-bedroom/before-1.jpg",
-        "beforeAlt": "Basement bedroom before"
-      },
-      {
-        "after": "/images/portfolio/basement-bedroom/after-2.jpg",
-        "afterAlt": "Basement bedroom 2 after",
-        "before": "/images/portfolio/basement-bedroom/before-2.jpg",
-        "beforeAlt": "Basement bedroom 2 before"
-      }
-    ]
-  },
-  {
     "id": "shed-conversion",
     "title": "Shed Conversion",
     "desc": "Converted a standard shed into a functional living space — insulation, flooring, interior finishing, and mini-split HVAC installation.",
@@ -260,66 +573,13 @@
     ]
   },
   {
-    "id": "presale-punchlist-details",
-    "title": "Pre-Sale Punch List Details",
-    "desc": "The smaller fixes from the same pre-sale punch list: replaced door trim, new door knobs, repaired bifold closet doors and new floor vents.",
-    "tags": [
-      "punchlist",
-      "carpentry",
-      "handyman"
-    ],
-    "featured": false,
-    "slides": [
-      {
-        "after": "/images/portfolio/presale-punchlist-details/01-exterior-door.jpg",
-        "afterAlt": "Exterior door with new trim",
-        "caption": "Exterior door and trim"
-      },
-      {
-        "after": "/images/portfolio/presale-punchlist-details/02-interior-door.jpg",
-        "afterAlt": "Interior door with new knob and trim",
-        "caption": "Interior door, new trim and knob",
-        "fit": "contain"
-      },
-      {
-        "after": "/images/portfolio/presale-punchlist-details/03-closet-doors.jpg",
-        "afterAlt": "Repaired bifold closet doors in a bedroom",
-        "caption": "Bifold closet doors repaired",
-        "fit": "contain"
-      },
-      {
-        "after": "/images/portfolio/presale-punchlist-details/04-floor-vent.jpg",
-        "afterAlt": "New floor vent cover installed on a hardwood floor",
-        "caption": "New floor vent"
-      }
-    ]
-  },
-  {
-    "id": "room-repair-flooring",
-    "title": "Room Repair, Flooring &amp; Trim",
-    "desc": "Drywall patch, insulation, moisture barrier, flooring reinstalled and new trim. The homeowner chose to handle the final paint.",
-    "tags": [
-      "flooring",
-      "carpentry",
-      "handyman"
-    ],
-    "featured": false,
-    "slides": [
-      {
-        "after": "/images/portfolio/room-repair-flooring/01-finished-room.jpg",
-        "afterAlt": "Room with repaired drywall, reinstalled flooring and new baseboard trim",
-        "caption": "Patched wall, reinstalled floor, new trim",
-        "fit": "contain"
-      }
-    ]
-  },
-  {
     "id": "bathroom-tile",
     "title": "Bathroom Tile",
     "desc": "Demo, sheetrock patching, ceiling float &amp; texture, shower pan install, and full shower &amp; floor tiling.",
     "tags": [
       "bathroom",
-      "tile"
+      "tile",
+      "sheetrock"
     ],
     "featured": false,
     "slides": [
@@ -347,7 +607,8 @@
     "desc": "Subcontract finish work on a general contractor&rsquo;s design: sheetrock hung, taped, textured, primed and painted; vanity, wallpaper, shower and floor tile, shower bench, grab bars and accessories installed.",
     "tags": [
       "bathroom",
-      "tile"
+      "tile",
+      "sheetrock"
     ],
     "featured": false,
     "slides": [
@@ -356,113 +617,6 @@
         "afterAlt": "Finished bathroom with tiled walk-in shower, patterned tile floor, wallpapered vanity wall and gold fixtures",
         "caption": "Subcontract work for a general contractor",
         "fit": "contain"
-      }
-    ]
-  },
-  {
-    "id": "carpet-to-lvp",
-    "title": "Carpet to LVP Flooring",
-    "desc": "New luxury vinyl plank across the main floor, replacing worn carpet in the living room, family room and hallway and continuing through the kitchen, dining area and laundry.",
-    "tags": [
-      "flooring"
-    ],
-    "featured": false,
-    "slides": [
-      {
-        "after": "/images/portfolio/carpet-to-lvp/living-after.jpg",
-        "afterAlt": "Living room with new luxury vinyl plank flooring",
-        "before": "/images/portfolio/carpet-to-lvp/living-before.jpg",
-        "beforeAlt": "Living room with worn carpet before new flooring"
-      },
-      {
-        "after": "/images/portfolio/carpet-to-lvp/family-after.jpg",
-        "afterAlt": "Family room with new luxury vinyl plank flooring",
-        "before": "/images/portfolio/carpet-to-lvp/family-before.jpg",
-        "beforeAlt": "Family room with old carpet being pulled up"
-      },
-      {
-        "after": "/images/portfolio/carpet-to-lvp/hallway-after.jpg",
-        "afterAlt": "Hallway with new luxury vinyl plank flooring",
-        "before": "/images/portfolio/carpet-to-lvp/hallway-before.jpg",
-        "beforeAlt": "Hallway with worn carpet before new flooring"
-      },
-      {
-        "after": "/images/portfolio/carpet-to-lvp/kitchen-dining-after.jpg",
-        "afterAlt": "Kitchen and dining nook with new luxury vinyl plank flooring",
-        "caption": "Kitchen and dining",
-        "fit": "contain"
-      },
-      {
-        "after": "/images/portfolio/carpet-to-lvp/laundry-after.jpg",
-        "afterAlt": "Laundry room and back hall with new luxury vinyl plank flooring",
-        "caption": "Laundry and back hall",
-        "fit": "contain"
-      }
-    ]
-  },
-  {
-    "id": "lvp-flooring",
-    "title": "LVP Flooring Install",
-    "desc": "Whole-home luxury vinyl plank installation — hallway, living room, dining room, kitchen, entry, and bathroom.",
-    "tags": [
-      "flooring"
-    ],
-    "featured": false,
-    "slides": [
-      {
-        "after": "/images/portfolio/22nd-ct-flooring/hallway-after.jpg",
-        "afterAlt": "Hallway LVP flooring after",
-        "before": "/images/portfolio/22nd-ct-flooring/hallway-before.jpg",
-        "beforeAlt": "Hallway before flooring"
-      },
-      {
-        "after": "/images/portfolio/22nd-ct-flooring/living-after.jpg",
-        "afterAlt": "Living room LVP flooring after",
-        "before": "/images/portfolio/22nd-ct-flooring/living-before.jpg",
-        "beforeAlt": "Living room before flooring"
-      },
-      {
-        "after": "/images/portfolio/22nd-ct-flooring/dining-after.jpg",
-        "afterAlt": "Dining room LVP flooring after",
-        "before": "/images/portfolio/22nd-ct-flooring/dining-before.jpg",
-        "beforeAlt": "Dining room before flooring"
-      },
-      {
-        "after": "/images/portfolio/22nd-ct-flooring/bathroom-after.jpg",
-        "afterAlt": "Bathroom LVP flooring after",
-        "before": "/images/portfolio/22nd-ct-flooring/bathroom-before.jpg",
-        "beforeAlt": "Bathroom before flooring"
-      },
-      {
-        "after": "/images/portfolio/22nd-ct-flooring/entry-after.jpg",
-        "afterAlt": "Entry with new LVP flooring"
-      },
-      {
-        "after": "/images/portfolio/22nd-ct-flooring/kitchen-after.jpg",
-        "afterAlt": "Kitchen with new LVP flooring"
-      }
-    ]
-  },
-  {
-    "id": "flooring-install",
-    "title": "Flooring Install",
-    "desc": "Replaced old parquet and carpet with durable LVP flooring throughout kitchen, stairs, and living areas.",
-    "tags": [
-      "flooring"
-    ],
-    "featured": false,
-    "slides": [
-      {
-        "after": "/images/portfolio/flooring-install/kitchen-after.jpg",
-        "afterAlt": "Kitchen floor after",
-        "before": "/images/portfolio/flooring-install/kitchen-before.jpg",
-        "beforeAlt": "Kitchen floor before"
-      },
-      {
-        "after": "/images/portfolio/flooring-install/stairs-after.jpg",
-        "afterAlt": "Stairs after",
-        "before": "/images/portfolio/flooring-install/stairs-before.jpg",
-        "beforeAlt": "Stairs before"
       }
     ]
   },
@@ -520,155 +674,6 @@
         "afterAlt": "Finished room with fresh paint, new flooring and built-in shelves",
         "caption": "Finished and painted",
         "fit": "contain"
-      }
-    ]
-  },
-  {
-    "id": "stove-removal-repairs",
-    "title": "Wood Stove Removal &amp; Repairs",
-    "desc": "Removed a wood stove and its exterior stovepipe, then patched the siding where the pipe ran. In the bathroom: new sheetrock and paint, a small chase built around a pipe, LVP tile flooring and trim. We also swapped out two exterior doors and painted the trim.",
-    "tags": [
-      "handyman",
-      "exterior",
-      "carpentry"
-    ],
-    "featured": false,
-    "slides": [
-      {
-        "after": "/images/portfolio/stove-removal-repairs/01-stovepipe-before.jpg",
-        "afterAlt": "Metal stovepipe running up the exterior siding of a home before removal",
-        "caption": "Before: stovepipe on the siding",
-        "fit": "contain"
-      },
-      {
-        "after": "/images/portfolio/stove-removal-repairs/02-siding-patched.jpg",
-        "afterAlt": "Board and batten siding patched where a stovepipe was removed",
-        "caption": "Pipe removed, siding patched",
-        "fit": "contain"
-      },
-      {
-        "after": "/images/portfolio/stove-removal-repairs/03-siding-wide.jpg",
-        "afterAlt": "Side of a home with repaired siding after stovepipe removal",
-        "caption": "Finished wall",
-        "fit": "contain"
-      },
-      {
-        "after": "/images/portfolio/stove-removal-repairs/04-bathroom.jpg",
-        "afterAlt": "Small bathroom with new sheetrock, paint, LVP tile floor and trim",
-        "caption": "Bathroom: sheetrock, paint, floor and trim",
-        "fit": "contain"
-      },
-      {
-        "after": "/images/portfolio/stove-removal-repairs/05-exterior-doors.jpg",
-        "afterAlt": "Two new white exterior doors with freshly painted dark trim",
-        "caption": "Doors swapped, trim painted"
-      }
-    ]
-  },
-  {
-    "id": "hallway-wainscoting",
-    "title": "Hallway Wainscoting",
-    "desc": "Installed wainscoting panels and fresh paint to add character and a finished look to the hallway.",
-    "tags": [
-      "carpentry"
-    ],
-    "featured": false,
-    "slides": [
-      {
-        "after": "/images/portfolio/hallway-wainscoting/after.jpg",
-        "afterAlt": "Hallway wainscoting after",
-        "before": "/images/portfolio/hallway-wainscoting/before.jpg",
-        "beforeAlt": "Hallway wainscoting before"
-      }
-    ]
-  },
-  {
-    "id": "sliding-door-trim",
-    "title": "Sliding Door Trim",
-    "desc": "Replaced and finished trim around sliding door for a clean, polished look.",
-    "tags": [
-      "carpentry",
-      "handyman"
-    ],
-    "featured": false,
-    "slides": [
-      {
-        "after": "/images/portfolio/sliding-door/after.jpg",
-        "afterAlt": "Sliding door trim after",
-        "before": "/images/portfolio/sliding-door/before.jpg",
-        "beforeAlt": "Sliding door trim before"
-      }
-    ]
-  },
-  {
-    "id": "window-sills",
-    "title": "Window Sills",
-    "desc": "Repaired and refinished damaged window sills — restoring a clean, polished look.",
-    "tags": [
-      "carpentry",
-      "handyman"
-    ],
-    "featured": false,
-    "slides": [
-      {
-        "after": "/images/portfolio/window-sills/sill1After.jpg",
-        "afterAlt": "Window sill 1 after",
-        "before": "/images/portfolio/window-sills/sill1Before.jpg",
-        "beforeAlt": "Window sill 1 before"
-      },
-      {
-        "after": "/images/portfolio/window-sills/sill2After.jpg",
-        "afterAlt": "Window sill 2 after",
-        "before": "/images/portfolio/window-sills/sill2Before.jpg",
-        "beforeAlt": "Window sill 2 before"
-      }
-    ]
-  },
-  {
-    "id": "bedroom-renovation",
-    "title": "Bedroom Renovation",
-    "desc": "Removed wallpaper, fresh paint with accent walls, and new carpet for clean, modern bedrooms.",
-    "tags": [
-      "remodel",
-      "handyman"
-    ],
-    "featured": false,
-    "slides": [
-      {
-        "after": "/images/portfolio/bedroom-renovation/after-1.jpg",
-        "afterAlt": "Bedroom 1 after",
-        "before": "/images/portfolio/bedroom-renovation/before-1.jpg",
-        "beforeAlt": "Bedroom 1 before"
-      },
-      {
-        "after": "/images/portfolio/bedroom-renovation/after-2.jpg",
-        "afterAlt": "Bedroom 2 after",
-        "before": "/images/portfolio/bedroom-renovation/before-2.jpg",
-        "beforeAlt": "Bedroom 2 before"
-      }
-    ]
-  },
-  {
-    "id": "vanity-painting",
-    "title": "Vanity Painting",
-    "desc": "Transformed dated oak vanities with bold paint, new hardware, and modern faucets.",
-    "tags": [
-      "bathroom",
-      "handyman"
-    ],
-    "featured": false,
-    "slides": [
-      {
-        "after": "/images/portfolio/vanity-painting/after-1.jpg",
-        "afterAlt": "Single vanity after",
-        "before": "/images/portfolio/vanity-painting/before-1.jpg",
-        "beforeAlt": "Single vanity before"
-      },
-      {
-        "after": "/images/portfolio/vanity-painting/after-2.jpg",
-        "afterAlt": "Double vanity after",
-        "before": "/images/portfolio/vanity-painting/before-2.jpg",
-        "beforeAlt": "Double vanity before"
       }
     ]
   },
